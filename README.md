@@ -33,17 +33,11 @@ O objetivo é implementar um banco de dados relacional para um jogo de RPG onlin
 
 
 | Tabela | Finalidade |
-
 |---|---|
-
 | USUARIOS | Armazenar os dados dos usuários. |
-
 | CLASSES | Armazenar as classes dos personagens. |
-
 | HABILIDADES | Armazenar as habilidades disponíveis. |
-
 | PERSONAGENS | Armazenar os personagens dos usuários. |
-
 | CLASSES_HABILIDADES | Relacionar classes e habilidades. |
 
 
@@ -149,5 +143,6 @@ SENAI-DF — Programador Full Stack
 
 
 Dezembro de 2026
+
 
 
