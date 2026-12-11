@@ -1,8 +1,8 @@
-\# RPG Online — Banco de Dados
+﻿# RPG Online — Banco de Dados
 
 
 
-\## Sobre o projeto
+## Sobre o projeto
 
 
 
@@ -14,21 +14,21 @@ O objetivo é implementar um banco de dados relacional para um jogo de RPG onlin
 
 
 
-\## Tecnologias utilizadas
+## Tecnologias utilizadas
 
 
 
-\- Microsoft SQL Server
+- Microsoft SQL Server
 
-\- SQL Server Management Studio (SSMS)
+- SQL Server Management Studio (SSMS)
 
-\- SQL — Structured Query Language
+- SQL — Structured Query Language
 
-\- Git e GitHub
+- Git e GitHub
 
 
 
-\## Estrutura do banco de dados
+## Estrutura do banco de dados
 
 
 
@@ -44,53 +44,53 @@ O objetivo é implementar um banco de dados relacional para um jogo de RPG onlin
 
 | PERSONAGENS | Armazenar os personagens dos usuários. |
 
-| CLASSES\_HABILIDADES | Relacionar classes e habilidades. |
+| CLASSES_HABILIDADES | Relacionar classes e habilidades. |
 
 
 
-\## Relacionamentos
+## Relacionamentos
 
 
 
-\- USUARIOS e PERSONAGENS: 1:N.
+- USUARIOS e PERSONAGENS: 1:N.
 
-\- CLASSES e PERSONAGENS: 1:N.
+- CLASSES e PERSONAGENS: 1:N.
 
-\- CLASSES e HABILIDADES: N:N, por meio da tabela CLASSES\_HABILIDADES.
-
-
-
-\## Recursos implementados
+- CLASSES e HABILIDADES: N:N, por meio da tabela CLASSES_HABILIDADES.
 
 
 
-\- Cinco tabelas relacionais.
-
-\- Cinco chaves primárias, sendo uma composta.
-
-\- Quatro chaves estrangeiras.
-
-\- Numeração automática com IDENTITY.
-
-\- Restrições NOT NULL e UNIQUE.
-
-\- Integridade referencial.
+## Recursos implementados
 
 
 
-\## Como executar
+- Cinco tabelas relacionais.
+
+- Cinco chaves primárias, sendo uma composta.
+
+- Quatro chaves estrangeiras.
+
+- Numeração automática com IDENTITY.
+
+- Restrições NOT NULL e UNIQUE.
+
+- Integridade referencial.
 
 
 
-1\. Abra o SQL Server Management Studio.
+## Como executar
 
-2\. Conecte-se a uma instância do SQL Server.
 
-3\. Abra o arquivo RPGOnline.sql.
 
-4\. Pressione F5 para executar o script.
+1. Abra o SQL Server Management Studio.
 
-5\. Atualize a lista de bancos de dados.
+2. Conecte-se a uma instância do SQL Server.
+
+3. Abra o arquivo RPGOnline.sql.
+
+4. Pressione F5 para executar o script.
+
+5. Atualize a lista de bancos de dados.
 
 
 
@@ -98,29 +98,29 @@ O banco RPGOnline e suas cinco tabelas serão criados automaticamente.
 
 
 
-\*\*Importante:\*\* o script deve ser executado em uma instância onde o banco RPGOnline ainda não exista.
+**Importante:** o script deve ser executado em uma instância onde o banco RPGOnline ainda não exista.
 
 
 
-\## Testes realizados
+## Testes realizados
 
 
 
-\- Verificação das tabelas e dos tipos de dados.
+- Verificação das tabelas e dos tipos de dados.
 
-\- Validação das chaves primárias e estrangeiras.
+- Validação das chaves primárias e estrangeiras.
 
-\- Inserção de registros válidos.
+- Inserção de registros válidos.
 
-\- Rejeição de relacionamentos inválidos.
+- Rejeição de relacionamentos inválidos.
 
-\- Rejeição de chaves compostas duplicadas.
+- Rejeição de chaves compostas duplicadas.
 
-\- Rejeição de e-mails duplicados.
+- Rejeição de e-mails duplicados.
 
-\- Consultas relacionais utilizando INNER JOIN.
+- Consultas relacionais utilizando INNER JOIN.
 
-\- Execução integral do script em um banco independente de validação.
+- Execução integral do script em um banco independente de validação.
 
 
 
@@ -128,7 +128,7 @@ Todos os testes realizados apresentaram os resultados esperados.
 
 
 
-\## Segurança
+## Segurança
 
 
 
@@ -136,7 +136,7 @@ O campo Senha foi dimensionado para armazenar hashes de senhas. A geração e a 
 
 
 
-\## Autor
+## Autor
 
 
 
@@ -149,4 +149,5 @@ SENAI-DF — Programador Full Stack
 
 
 Dezembro de 2026
+
 
